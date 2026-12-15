@@ -10,5 +10,5 @@ object Config {
      *
      * Sin barra final.
      */
-    const val API_BASE_URL = "http://192.168.1.14:3000"
+    const val API_BASE_URL = "http://agregar ip:3000"
 }
